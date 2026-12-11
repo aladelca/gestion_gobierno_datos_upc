@@ -3,3 +3,15 @@
 .codex
 .mcp*
 .statamcp
+# medallion-s3
+infra/.terraform/
+infra/*.tfstate
+infra/*.tfstate.*
+infra/tfplan
+infra/carga_estrella/.terraform/
+infra/carga_estrella/*.tfstate*
+infra/carga_estrella/tfplan
+infra/crash.log
+
+# Copias locales de datos crudos (la copia oficial vive en bronze)
+data/
