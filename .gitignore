@@ -1,2 +1,5 @@
 .env
 .claude
+.codex
+.mcp*
+.statamcp
